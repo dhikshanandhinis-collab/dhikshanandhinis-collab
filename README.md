@@ -44,8 +44,8 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Behave](https://img.shields.io/badge/Behave-BDD-2E8B57?style=for-the-badge)
 ![Gherkin](https://img.shields.io/badge/Gherkin-BDD-2E8B57?style=for-the-badge)
-![API Testing](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![DB Testing](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![API Testing](https://img.shields.io/badge/API%20Testing-REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![DB Testing](https://img.shields.io/badge/Database-Testing-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 
 ### 📺 Android TV & Device Testing
