@@ -5,7 +5,7 @@
 
 📍 Bangalore, India  
 📧 dhikshanandhiniselvakumar@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/dhikshanandhini/) | [GitHub](https://github.com/dhikshanandhini03) | [Portfolio](https://github.com/dhikshanandhini03/dhiksha-portfolio)
+🔗 [LinkedIn](https://linkedin.com/in/dhikshanandhini/) | [GitHub](https://github.com/dhikshanandhinis-collab) | [Portfolio](https://github.com/dhikshanandhini03/dhiksha-portfolio)
 
 ---
 
@@ -25,7 +25,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhikshanandhini/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhikshanandhini03)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhikshanandhinis-collab)
 
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhikshanandhiniselvakumar@gmail.com)
 
@@ -161,11 +161,11 @@ CGPA: **9.3**
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=dhikshanandhini03&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
+![](https://github-readme-stats.vercel.app/api?username=dhikshanandhinis-collab&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=dhikshanandhini03&theme=tokyonight&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=dhikshanandhinis-collab&theme=tokyonight&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhikshanandhini03&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhikshanandhinis-collab&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
 
@@ -173,4 +173,4 @@ CGPA: **9.3**
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=dhikshanandhini03&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=dhikshanandhinis-collab&icon=0&color=0)](https://visitcount.itsvg.in)
