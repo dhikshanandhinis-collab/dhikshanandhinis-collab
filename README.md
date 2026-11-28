@@ -44,6 +44,9 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Behave](https://img.shields.io/badge/Behave-BDD-2E8B57?style=for-the-badge)
 ![Gherkin](https://img.shields.io/badge/Gherkin-BDD-2E8B57?style=for-the-badge)
+![API Testing](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![DB Testing](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
 
 ### 📺 Android TV & Device Testing
 
